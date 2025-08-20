@@ -1,0 +1,100 @@
+
+
+/* banner style start */
+.banner{
+    height: 615px;
+    background-image: linear-gradient(0deg,rgb(16, 16, 16) -19.5%,rgba(16, 16, 16, 0) 100%), url("../images/Banner\ Image.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .banner-contant .banner-title{
+    color: rgb(253, 254, 254);
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.8;
+    margin: 0px;
+}
+.banner .banner-contant .banner-detail{
+    color: rgb(250, 253, 255);
+    font-size: 90px;
+    font-weight: 800;
+    line-height: 70px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.off-card{
+    text-align: center;    
+}
+.off-card .card-title{
+    color: #FF0000;
+    font-size: 88px;
+    font-weight: bold;
+    line-height: 70px;
+    letter-spacing: 0%;
+    margin-bottom: 0;
+}
+.off-card .card-details{
+    color: #FF0000;
+    font-size: 15px;
+    font-weight: medium;
+    line-height: 40px;
+    letter-spacing: 0%;
+    margin-bottom: 0;
+}
+.off-card .card-subtitle{
+     color: #070211;
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 60px;
+    letter-spacing: 0%;
+    margin-top: 3px;
+
+}
+.new-year-img{
+    height: 400px;
+    width: 601px;
+}
+
+.party{
+    background-image: url(../images/Vectorrr.png);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;   
+}
+.party-section{
+    padding: 133px 190px 291px 126px;
+   color: #FFFFFF;
+}
+
+.year-img{
+    padding: 68px 138px 67px 250px;
+}
+
+.party-title{
+    color: #FFFFFF;
+    font-size: 65px;
+    font-weight: 500;
+    margin-bottom: 0px;
+}
+
+.btn{
+    padding: 14px 18px 14px 18px;
+    color: rgb(9, 240, 163);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(62, 62, 62);
+    cursor: pointer;
+}
